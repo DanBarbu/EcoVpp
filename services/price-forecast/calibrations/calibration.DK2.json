@@ -1,9 +1,9 @@
 {
   "mode": "anchored",
-  "p_zero": 136.438,
-  "slope": 2.5833,
-  "correlation": 0.045,
-  "n": 358,
+  "p_zero": 87.725,
+  "slope": 21.9072,
+  "correlation": 0.3816,
+  "n": 359,
   "threshold": 0.9,
-  "fitted_at": 1789383122.1541982
+  "fitted_at": 1795450733.9181895
 }
