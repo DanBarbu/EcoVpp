@@ -1,60 +1,59 @@
 Source: energycharts | window: 14d | threshold: 90%
 Weather: open-meteo-archive (historical, matches market window)
 
-[AT] Austria                r=+0.277 n= 359 -> anchored    [ANCHOR]
-[BE] Belgium                r=+0.336 n= 359 -> anchored    [ANCHOR]
-[BG] Bulgaria               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=BG&start=2026-11-16&end=2026-11-30'
-For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[HR] Croatia                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=HR&start=2026-11-16&end=2026-11-30'
+[AT] Austria                r=-0.022 n= 359 -> anchored    [ANCHOR]
+[BE] Belgium                r=+0.291 n= 359 -> anchored    [ANCHOR]
+[BG] Bulgaria               r=+0.101 n= 358 -> anchored    [ANCHOR]
+[HR] Croatia                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=HR&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 [CY] Cyprus                 SKIPPED — market fetch failed: zone CY has no Energy-Charts mapping; use --source entsoe
-[CZ] Czechia                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=CZ&start=2026-11-16&end=2026-11-30'
+[CZ] Czechia                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=CZ&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[DK1] Denmark West           r=+0.402 n= 359 -> anchored    [ANCHOR]
-[DK2] Denmark East           SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=DK2&start=2026-11-16&end=2026-11-30'
+[DK1] Denmark West           r=+0.184 n= 359 -> anchored    [ANCHOR]
+[DK2] Denmark East           r=+0.187 n= 359 -> anchored    [ANCHOR]
+[EE] Estonia                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=EE&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[EE] Estonia                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=EE&start=2026-11-16&end=2026-11-30'
+[FI] Finland                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=FI&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[FI] Finland                r=+0.372 n= 358 -> anchored    [ANCHOR]
-[FR] France                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=FR&start=2026-11-16&end=2026-11-30'
+[FR] France                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=FR&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[DE_LU] Germany-Luxembourg     SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-16&end=2026-11-30'
+[DE_LU] Germany-Luxembourg     SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=DE-LU&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[GR] Greece                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=GR&start=2026-11-16&end=2026-11-30'
+[GR] Greece                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=GR&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[HU] Hungary                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=HU&start=2026-11-16&end=2026-11-30'
+[HU] Hungary                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=HU&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[IE] Ireland (SEM)          SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IE&start=2026-11-16&end=2026-11-30'
+[IE] Ireland (SEM)          SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IE&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[IT_NORD] Italy North            SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IT-North&start=2026-11-16&end=2026-11-30'
+[IT_NORD] Italy North            SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IT-North&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[IT_CNOR] Italy Centre-North     SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IT-Centre-North&start=2026-11-16&end=2026-11-30'
+[IT_CNOR] Italy Centre-North     SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IT-Centre-North&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[IT_SUD] Italy South            SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IT-South&start=2026-11-16&end=2026-11-30'
+[IT_SUD] Italy South            SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=IT-South&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[LV] Latvia                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=LV&start=2026-11-16&end=2026-11-30'
+[LV] Latvia                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=LV&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[LT] Lithuania              SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=LT&start=2026-11-16&end=2026-11-30'
+[LT] Lithuania              SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=LT&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 [MT] Malta                  SKIPPED — market fetch failed: zone MT has no Energy-Charts mapping; use --source entsoe
-[NL] Netherlands            SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=NL&start=2026-11-16&end=2026-11-30'
+[NL] Netherlands            SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=NL&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[PL] Poland                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=PL&start=2026-11-16&end=2026-11-30'
+[PL] Poland                 SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=PL&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[PT] Portugal               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=PT&start=2026-11-16&end=2026-11-30'
+[PT] Portugal               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=PT&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[RO] Romania                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=RO&start=2026-11-16&end=2026-11-30'
+[RO] Romania                SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=RO&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[SK] Slovakia               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SK&start=2026-11-16&end=2026-11-30'
+[SK] Slovakia               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SK&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[SI] Slovenia               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SI&start=2026-11-16&end=2026-11-30'
+[SI] Slovenia               SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SI&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[ES] Spain                  SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=ES&start=2026-11-16&end=2026-11-30'
+[ES] Spain                  SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=ES&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[SE3] Sweden SE3             SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SE3&start=2026-11-16&end=2026-11-30'
+[SE3] Sweden SE3             SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SE3&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
-[SE4] Sweden SE4             SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SE4&start=2026-11-16&end=2026-11-30'
+[SE4] Sweden SE4             SKIPPED — market fetch failed: Client error '429 Too Many Requests' for url 'https://api.energy-charts.info/price?bzn=SE4&start=2026-11-23&end=2026-12-07'
 For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
 
-Summary: 4 zones calibrated, mean r=+0.347, 4 below 90% -> anchored to market price.
-Skipped: 26 zone(s) — BG, HR, CY, CZ, DK2, EE, FR, DE_LU, GR, HU, IE, IT_NORD, IT_CNOR, IT_SUD, LV, LT, MT, NL, PL, PT, RO, SK, SI, ES, SE3, SE4
+Summary: 5 zones calibrated, mean r=+0.148, 5 below 90% -> anchored to market price.
+Skipped: 25 zone(s) — HR, CY, CZ, EE, FI, FR, DE_LU, GR, HU, IE, IT_NORD, IT_CNOR, IT_SUD, LV, LT, MT, NL, PL, PT, RO, SK, SI, ES, SE3, SE4
